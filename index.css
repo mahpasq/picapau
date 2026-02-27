@@ -1,36 +1,25 @@
-body{
-    background-color: #1a1a1a;
-    color: #00ff88;
-    font-family: 'Monsieur La Doulaise', sans-serif;
+body {
+    background-color: #e20404;
+    color: rgb(248, 244, 0);
     text-align: center;
-    font-size: large;
+    font-family: Arial, sans-serif;
 }
 
-img{
-    border-radius: 20px;
-    border: 5px solid #00ff88;
-    box-shadow: 0px 0px 20px #00ff88;
+img {
     width: 300px;
-    height: auto;
-}
-
-.foto-post {
-    filter: sepia(0.8);
-    filter: blur(5px);
-    filter: hue-rotate(90deg);
-    filter: drop-shadow(10px 10px 30px blue);
-}
-
-img:hover{
-    transform: scale(1.1);
-    filter: grayscale(50%);
-    cursor: pointer;
+    margin: 20px;
+    border-radius: 20px;
     transition: 0.5s;
 }
 
+/* 🔴 Efeito do Charles */
+#charles:hover {
+    transform: scale(1.1) rotate(0deg);
+    box-shadow: 0px 0px 40px rgb(255, 236, 67);
+}
 
-
-@font-face {
-    font-family: 'Monsieur La Doulaise';
-    src: url(MonsieurLaDoulaise-Regular.ttf);
+/* 🟣 Efeito do Hamilton */
+#hamilton:hover {
+    transform: scale(1.1) translateY(20px);
+    box-shadow: 0px 0px 40px rgb(243, 220, 16);
 }
